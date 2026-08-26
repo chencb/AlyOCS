@@ -1,0 +1,11 @@
+{
+  "name": "AlyOCS",
+  "user": "ubuntu",
+  "install": "npm install && bash .cursor/setup-memcached.sh",
+  "terminals": [
+    {
+      "name": "memcached (SASL test server)",
+      "command": "bash .cursor/start-memcached.sh"
+    }
+  ]
+}
